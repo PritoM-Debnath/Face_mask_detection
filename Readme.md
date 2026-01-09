@@ -19,6 +19,3 @@ Ensure you have Python installed. You will need the following libraries:
 - NumPy
 - Scikit-learn
 
-You can install them using:
-```bash
-pip install tensorflow opencv-python numpy scikit-learn
